@@ -1,4 +1,4 @@
-Welcome to the raighar wiki!
+# Welcome to the raighar wiki!
 <!DOCTYPE html>
 <html lang="en">
 <head>
